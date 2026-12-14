@@ -26,3 +26,5 @@ sass:
   style: compressed
 include:
   - _redirects
+  - _worker.js
+  - _routes.json

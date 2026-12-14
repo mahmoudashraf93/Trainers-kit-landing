@@ -54,4 +54,8 @@ Build the commit that is on origin/master. A push alone does not publish the cus
     bundle exec ruby _scripts/check.rb
     wrangler pages deploy _site --project-name trainerskit --branch master --commit-hash "$(git rev-parse HEAD)"
 
-Check the live sitemap and downloads after deployment. A missing path and the retired changelog must return 404. The www redirect belongs to Cloudflare Single Redirects in the trainerskitapp.com zone. It matches only www.trainerskitapp.com and preserves paths and query strings.
+Check the live sitemap and downloads after deployment. A missing path and the retired changelog must return 404. Pages uses `_worker.js` for permanent redirects from www.trainerskitapp.com and trainerskit.pages.dev to the canonical site. Verify both a nested page and a query string. `_routes.json` lets Pages serve static assets directly.
+
+## App Store links
+
+With an existing editable iOS draft, run `python3 _scripts/app_store_links.py` using the authenticated asc CLI. It checks the bundle and locale, updates only the three website fields and reads them back. It cannot create a version, submit a build or release the app.
