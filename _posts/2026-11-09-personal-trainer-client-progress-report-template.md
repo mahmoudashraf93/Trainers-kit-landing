@@ -18,6 +18,10 @@ A monthly progress report is not a longer version of the weekly check-in. The ch
 
 A shared report gives the client a chance to recognize progress, discuss obstacles, and decide what they would like to do next.
 
+**Using a six-week review?** Enter the actual start and end dates in the Reporting period field and count attendance over the same window. For a client-facing copy, use the editable Word version to change “Progress this month” and “Next month” to “Progress this period” and “Next period.” The fillable PDF accepts your dates, but its headings stay the same.
+
+**Six-week example (fictional):** 5 October to 15 November 2026; 11 of 12 sessions completed; seated cable row went from 32 kg to 40 kg for 3 sets of 10. Keep the same rep target next period and review again on 27 December.
+
 ---
 
 ## Check-In vs. Progress Report: Key Differences
@@ -116,7 +120,7 @@ __________________________________________________________
 
 ## Completed Example
 
-**Client:** Sofía, 31, three months into twice-weekly training. Goal: build upper-body strength and improve posture after years of desk work.
+**Fictional client:** Sofía, 31, three months into twice-weekly training. Goal: build upper-body strength and improve posture after years of desk work.
 
 ---
 
