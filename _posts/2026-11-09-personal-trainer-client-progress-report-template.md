@@ -1,9 +1,17 @@
 ---
 layout: post
-title: "Personal Trainer Client Progress Report Template: A Monthly Review with Completed Example"
-description: "Copyable monthly client progress report template for personal trainers — with a worked example and explanation of how it differs from the weekly check-in."
+title: "Personal Trainer Client Progress Report Template"
+description: "Download a free monthly progress report in Word or fillable PDF. Compare three measures, review attendance and plan the next month with a completed example."
 category: "THE PRACTICAL TOOLKIT"
 reading_time: 7
+short_title: "Monthly progress report"
+related: ["free-personal-trainer-client-progress-tracker", "personal-trainer-weekly-check-in-template"]
+updated: 2026-12-14
+downloads:
+  - label: Fillable PDF
+    url: /assets/downloads/trainerskit-monthly-progress-report.pdf
+  - label: Editable Word
+    url: /assets/downloads/trainerskit-monthly-progress-report.docx
 ---
 
 A monthly progress report is not a longer version of the weekly check-in. The check-in is a quick pulse — it captures how the current week felt and flags anything that needs attention before the next session. The monthly report steps back, synthesises trends across four weeks, and creates a natural point for a collaborative conversation about what's working and what should change.
@@ -27,6 +35,9 @@ A shared report gives the client a chance to recognize progress, discuss obstacl
 
 ## The Template
 
+{% include copy.html target="report-template" label="Copy report template" %}
+
+<div id="report-template" markdown="1">
 ```
 MONTHLY PROGRESS REPORT
 Client: ____________________  Period: ____________ to ____________
@@ -99,6 +110,7 @@ TRAINER NOTES (internal — not necessarily shared with client)
 Program notes and rationale for changes:
 __________________________________________________________
 ```
+</div>
 
 ---
 

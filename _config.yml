@@ -24,3 +24,5 @@ exclude:
   - live-site.png
 sass:
   style: compressed
+include:
+  - _redirects

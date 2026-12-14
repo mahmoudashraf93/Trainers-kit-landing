@@ -1,9 +1,15 @@
 ---
 layout: post
-title: "Personal Trainer Weekly Check-In Template: Stay Connected Without Overwhelming Your Clients"
-description: "A weekly check-in template for personal trainers — completed example, sample coach reply, and guidance on non-responses and program adjustments."
+title: "Weekly Check-In Template for Personal Trainers"
+description: "Download a fillable weekly check-in or copy five questions for your client. See a completed example and a sample coach reply."
 category: "THE PRACTICAL TOOLKIT"
 reading_time: 6
+short_title: "Weekly check-in"
+related: ["personal-trainer-client-progress-report-template", "personal-trainer-client-retention"]
+updated: 2026-12-14
+downloads:
+  - label: Fillable PDF
+    url: /assets/downloads/trainerskit-weekly-check-in.pdf
 ---
 
 A weekly check-in keeps training relevant between sessions. Without one, trainers are flying blind: they don't know if the client slept well, tweaked something, hit a stressful week at work, or quietly stopped doing the homework. With a good one, the check-in takes the client two minutes to complete and gives the trainer enough signal to adapt programming intelligently.
@@ -14,10 +20,9 @@ The key word is *compact*. A check-in that asks twelve questions will get ignore
 
 ## The Template
 
-Send this weekly — ideally on a consistent day (Sunday evening or Monday morning tends to work well for clients who train mid-week).
+{% include copy.html target="weekly-message" label="Copy check-in" %}
 
----
-
+<div id="weekly-message" markdown="1">
 **Weekly Check-In — [Client First Name]**
 *Takes about 2 minutes. No right or wrong answers.*
 
@@ -33,6 +38,7 @@ Send this weekly — ideally on a consistent day (Sunday evening or Monday morni
 **4. One thing that went well this week (training or otherwise):**
 
 **5. Anything you want to adjust, try, or talk about next session?**
+</div>
 
 ---
 

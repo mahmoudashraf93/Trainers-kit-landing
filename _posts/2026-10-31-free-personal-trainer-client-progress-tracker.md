@@ -19,6 +19,9 @@ toc:
     id: how-to-use
   - title: Make progress meaningful
     id: meaningful-progress
+seo_title: "Free Personal Trainer Client Progress Tracker"
+short_title: "Excel progress tracker"
+related: ["how-to-track-fitness-progress-without-weight", "personal-trainer-client-progress-report-template"]
 ---
 ## What to track for each client {#what-to-track}
 
@@ -40,12 +43,3 @@ The **Tracker** tab starts blank. The **Example** tab contains fictional data, s
 ## Make progress meaningful {#meaningful-progress}
 
 Numbers are most useful alongside a conversation. Ask what feels easier, what has been difficult, and whether the goal still fits. Measurements are optional: agree with each client on what they are comfortable tracking, and keep their information private.
-
-<aside class="article-app-cta" aria-label="Get TrainersKit">
-  <div>
-    <p class="article-app-cta-label">TRAINERSKIT FOR PERSONAL TRAINERS</p>
-    <h2>Client progress, in your pocket.</h2>
-    <p>Keep client details and measurements close at hand with TrainersKit.</p>
-  </div>
-  <a class="app-store-badge" href="{{ site.appstore_link }}" aria-label="Download TrainersKit on the App Store"><img src="{{ '/assets/appstore.png' | relative_url }}" alt="Download on the App Store" width="420" height="140" loading="lazy"></a>
-</aside>

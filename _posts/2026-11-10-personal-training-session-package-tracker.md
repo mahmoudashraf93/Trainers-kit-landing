@@ -1,12 +1,24 @@
 ---
 layout: post
-title: "Personal Training Session Package Tracker: A Free Spreadsheet Template"
-description: "Track personal training session credits with a copyable spreadsheet, simple formulas and a worked example for cancellations and make-ups."
+title: "Personal Training Session Package Tracker for Excel"
+description: "Download a free Excel tracker that calculates remaining sessions. Log completed visits, cancellations and forfeited credits by package."
 category: "THE PRACTICAL TOOLKIT"
 reading_time: 6
+short_title: "Session package tracker"
+related: ["personal-training-session-notes-template", "personal-trainer-client-retention"]
+updated: 2026-12-14
+downloads:
+  - label: Excel workbook
+    url: /assets/downloads/trainerskit-session-package-tracker.xlsx
 ---
 
 When a client asks how many sessions they have left, a useful tracker should show both the balance and the events behind it. This two-sheet template works in Excel or Google Sheets. It tracks credits, not invoices or revenue, and the tables below are free to copy.
+
+## Use the Excel workbook
+
+Enter each purchase once in **Packages**. Use a unique code such as BEN-01 for each package. In **Log**, select a status for each visit and enter the matching code. The balance updates automatically. Review any highlighted rows before sharing a balance.
+
+The workbook has space for 100 packages and 500 visits. The steps below show how to build your own sheet from scratch. They use a header in row 1. The download includes instructions above its headers and already contains the formulas.
 
 ## Set the rules before tracking
 

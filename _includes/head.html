@@ -1,18 +1,47 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% assign seo_title = page.title | default: site.title %}
-  {% assign seo_description = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 %}
-  <title>{% if page.title %}{{ seo_title | escape }} | {% endif %}{{ site.title | escape }}</title>
-  <meta name="description" content="{{ seo_description | escape }}">
-  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% assign title = page.seo_title | default: page.title | default: site.title %}
+  {% assign description = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 %}
+  {% assign canonical = page.url | absolute_url %}
+  {% assign image = page.image | default: '/assets/site/app-icon.png' | absolute_url %}
+  <title>{{ title | escape }}{% if page.title %} | {{ site.title | escape }}{% endif %}</title>
+  <meta name="description" content="{{ description | escape }}">
+  {% if page.noindex %}
+  <meta name="robots" content="noindex, follow">
+  {% else %}
+  <link rel="canonical" href="{{ canonical | escape }}">
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
-  <meta property="og:title" content="{{ seo_title | escape }} | {{ site.title | escape }}">
-  <meta property="og:description" content="{{ seo_description | escape }}">
-  <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <meta property="og:image" content="{{ '/assets/site/app-icon.png' | absolute_url }}">
+  <meta property="og:site_name" content="TrainersKit">
+  <meta property="og:title" content="{{ title | escape }}">
+  <meta property="og:description" content="{{ description | escape }}">
+  <meta property="og:url" content="{{ canonical | escape }}">
+  <meta property="og:image" content="{{ image | escape }}">
   <meta name="twitter:card" content="summary">
+  {% if page.layout == 'post' %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "mainEntityOfPage": {{ canonical | jsonify }},
+      "headline": {{ page.title | jsonify }},
+      "description": {{ description | jsonify }},
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      {% if page.updated %}"dateModified": {{ page.updated | date_to_xmlschema | jsonify }},{% endif %}
+      {% if page.image %}"image": {{ image | jsonify }},{% endif %}
+      "publisher": {"@type": "Organization", "name": "TrainersKit", "url": {{ site.url | jsonify }}}
+    }
+  </script>
+  {% endif %}
+  {% endif %}
   <meta name="apple-itunes-app" content="app-id=6446181545">
   <link rel="icon" href="{{ '/assets/site/app-icon.png' | relative_url }}">
+  <script>
+    // The legacy App Store links open a GitHub Pages project with no root assets.
+    if (location.hostname === 'mahmoudashraf93.github.io' && location.pathname.startsWith('/Trainers-kit-landing/')) {
+      const destination = {% if page.url == '/' %}'https://trainerskitapp.com/support/'{% else %}{{ page.url | prepend: 'https://trainerskitapp.com' | jsonify }}{% endif %};
+      location.replace(destination + location.search + location.hash);
+    }
+  </script>
   <link rel="stylesheet" href="{{ '/assets/site/style.css' | relative_url }}">
 </head>

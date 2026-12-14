@@ -1,7 +1,30 @@
 ---
 layout: default
-description: TrainersKit helps personal trainers organize client details, fitness assessments, and progress in one place.
+seo_title: TrainersKit — Client Tracker for Personal Trainers
+description: Track client goals, assessments and progress on iPhone with TrainersKit. Get free personal training intake forms, consultation questions and progress reports.
 ---
-<section class="hero"><div class="wrap hero-content"><p class="eyebrow">BUILT FOR THE FLOOR</p><h1>Less admin.<br><span>More coaching.</span></h1><p class="hero-copy">TrainersKit helps personal trainers keep client information and progress in one place, so you can spend more time doing what you love... coaching.</p><a class="button hero-cta" href="{{ site.appstore_link }}">Get the app <span aria-hidden="true">→</span></a></div></section>
+<section class="hero"><div class="wrap hero-content"><p class="eyebrow">BUILT FOR THE FLOOR</p><h1>Less admin.<br><span>More coaching.</span></h1><p class="hero-copy">TrainersKit is a client tracker for personal trainers. Keep goals, fitness assessments and progress together on your iPhone.</p><a class="button hero-cta" href="{{ site.appstore_link }}">Get the app <span aria-hidden="true">→</span></a></div></section>
 <section class="features wrap" id="features"><div class="features-copy"><p class="eyebrow">KEEP EVERYTHING IN ONE PLACE</p><h2>Coaching, organized.</h2><p class="intro">From client details to fitness assessments, keep the information you need close at hand.</p><div class="feature-list"><div><span class="feature-number">01</span><div><h3>Client information</h3><p>Keep client details and goals at your fingertips.</p></div></div><div><span class="feature-number">02</span><div><h3>Fitness assessments</h3><p>Record measurements and keep a clearer picture of each client.</p></div></div><div><span class="feature-number">03</span><div><h3>Track progress</h3><p>See how your clients are progressing over time.</p></div></div></div></div><div class="screen-stage"><img src="{{ '/assets/site/clients.png' | relative_url }}" alt="TrainersKit client list showing fitness measurements and goals" width="1206" height="2622" loading="lazy"></div></section>
+<section class="toolkit" id="templates" aria-labelledby="toolkit-title">
+  <div class="wrap">
+    <p class="eyebrow">FREE COACHING TEMPLATES</p>
+    <h2 id="toolkit-title">From the first call to the monthly review.</h2>
+    <div class="resource-grid">
+      {% for slug in site.data.resources.featured %}
+        {% assign resource = site.posts | where: "slug", slug | first %}
+        <a class="resource" href="{{ resource.url | relative_url }}">
+          <span class="resource-index">0{{ forloop.index }} / {% if forloop.first %}PDF{% else %}PDF + WORD{% endif %}</span>
+          <h3>{{ resource.short_title | escape }}</h3>
+          <p>{% case slug %}
+            {% when "personal-training-consultation-questions" %}Plan a 20-minute call and leave space for the client’s questions.
+            {% when "personal-trainer-client-intake-form" %}Ask about goals, training experience and availability before the first session.
+            {% else %}Compare three measures, review attendance and agree on next month’s focus.
+          {% endcase %}</p>
+          <span class="resource-action">Get the template <span aria-hidden="true">→</span></span>
+        </a>
+      {% endfor %}
+    </div>
+    <a class="text-link" href="{{ '/blog/' | relative_url }}">Explore all coaching resources →</a>
+  </div>
+</section>
 <section class="closing"><div class="wrap closing-inner"><div><p class="eyebrow">MADE FOR PERSONAL TRAINERS</p><h2>More room for<br>what matters.</h2><p>Bring your client information together and get back to coaching.</p></div><a class="button" href="{{ site.appstore_link }}">Get the app <span aria-hidden="true">→</span></a></div></section>

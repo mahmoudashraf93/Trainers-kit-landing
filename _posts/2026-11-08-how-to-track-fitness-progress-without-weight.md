@@ -4,6 +4,9 @@ title: "How to Track Fitness Progress Without the Scale: Non-Scale Metrics for P
 description: "Practical methods for tracking fitness progress without the scale — strength, functional capacity, energy, and movement quality metrics, with a worked example."
 category: "THE PRACTICAL TOOLKIT"
 reading_time: 7
+seo_title: "How to Track Fitness Progress Without the Scale"
+short_title: "Non-scale progress"
+related: ["free-personal-trainer-client-progress-tracker", "personal-trainer-client-progress-report-template"]
 ---
 
 Body weight is the default metric in many fitness contexts, and for some clients tracking it is genuinely useful. But weight fluctuates by 1–3 kg day to day due to hydration, food volume, hormonal cycles, and bowel movements. It does not distinguish between changes in muscle, fat, water, or bone density. And for many clients — particularly those with a history of disordered eating, body image concerns, or complex relationships with their body — weight tracking is actively harmful.

@@ -1,49 +1,25 @@
 ---
 layout: post
-title: "Personal Training Consultation Questions: A 20-Minute Agenda and Sample Exchange"
-description: "Consultation questions for personal trainers — a 20-minute agenda, sample exchange, and guidance on distinguishing consultation from health screening."
+title: "17 Personal Training Consultation Questions for a 20-Minute Call"
+description: "Use these 17 questions to plan a first conversation. Download a one-page PDF with a timed agenda and room for notes, or copy the questions."
 category: "THE PRACTICAL TOOLKIT"
 reading_time: 7
----
-
-The consultation is not a sales pitch, and it is not a health screening. It is a conversation designed to answer one question on both sides: *Is this a good fit, and if so, how do we begin?*
-
-Trainers who conflate the consultation with a medical intake end up either collecting health data they are not qualified to act on, or unintentionally giving clients the impression that answering all the questions means they have been cleared to train. Neither is accurate or safe. The consultation is about goals, context, and expectations. Health screening is a separate, validated step that follows the official PAR-Q+ or your facility's required process.
-
----
-
-## What a Consultation Is (and Isn't)
-
-| A consultation is… | A consultation is not… |
-|---|---|
-| A two-way conversation about goals and fit | A substitute for pre-exercise health screening |
-| A chance to explain your scope of practice | An opportunity to diagnose or assess medical conditions |
-| A way to understand the client's life and schedule | A full fitness assessment |
-| A professional first impression | A commitment to sign up |
-
----
-
-## 20-Minute Agenda
-
-**Minutes 0–2: Welcome and framing**
-Set a relaxed, professional tone. Explain that this conversation helps you both figure out if working together makes sense and what that would look like.
-
-**Minutes 2–8: The client's goal and context**
-This is mostly listening. Use open questions, follow up, and don't rush to solutions.
-
-**Minutes 8–13: Practical fit and logistics**
-Schedule, commitment, setting, and expectations.
-
-**Minutes 13–17: Your approach and scope**
-What you do, what you don't do, what working together looks like day to day.
-
-**Minutes 17–20: Questions and next steps**
-Invite their questions. Agree on a clear next action before ending.
-
+short_title: "17 consultation questions"
+related: ["personal-trainer-client-intake-form", "personal-training-client-onboarding-checklist"]
+updated: 2026-12-14
+downloads:
+  - label: Fillable PDF
+    url: /assets/downloads/trainerskit-consultation-questions.pdf
 ---
 
 ## Consultation Questions
 
+
+Choose the questions that fit your client. Keep health screening separate and leave the last three minutes for their questions and a next step.
+
+{% include copy.html target="consultation-list" label="Copy all 17 questions" %}
+
+<div id="consultation-list" markdown="1">
 ### Opening
 
 - "Before I ask you anything — what made you decide to reach out now?"
@@ -78,6 +54,43 @@ Invite their questions. Agree on a clear next action before ending.
 ### Scope and Boundaries
 
 - "I want to make sure you know what I can help with and where I would point you elsewhere — are you aware of the difference between personal training and working with a physiotherapist or dietitian?"
+</div>
+
+---
+
+The consultation is not a sales pitch, and it is not a health screening. It is a conversation designed to answer one question on both sides: *Is this a good fit, and if so, how do we begin?*
+
+Trainers who conflate the consultation with a medical intake end up either collecting health data they are not qualified to act on, or unintentionally giving clients the impression that answering all the questions means they have been cleared to train. Neither is accurate or safe. The consultation is about goals, context, and expectations. Health screening is a separate, validated step that follows the official PAR-Q+ or your facility's required process.
+
+---
+
+## What a Consultation Is (and Isn't)
+
+| A consultation is… | A consultation is not… |
+|---|---|
+| A two-way conversation about goals and fit | A substitute for pre-exercise health screening |
+| A chance to explain your scope of practice | An opportunity to diagnose or assess medical conditions |
+| A way to understand the client's life and schedule | A full fitness assessment |
+| A professional first impression | A commitment to sign up |
+
+---
+
+## 20-Minute Agenda
+
+**Minutes 0–2: Welcome and framing**
+Set a relaxed, professional tone. Explain that this conversation helps you both figure out if working together makes sense and what that would look like.
+
+**Minutes 2–8: The client's goal and context**
+This is mostly listening. Use open questions, follow up, and don't rush to solutions.
+
+**Minutes 8–13: Experience and barriers**
+Ask about past training, equipment and the things that make a regular routine difficult.
+
+**Minutes 13–17: Expectations and scope**
+Discuss availability, communication and what working together would look like. Explain the limits of your role.
+
+**Minutes 17–20: Questions and next steps**
+Invite their questions. Agree on a clear next action before ending.
 
 ---
 

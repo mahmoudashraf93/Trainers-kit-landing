@@ -4,6 +4,9 @@ title: "Personal Trainer Client Goal-Setting Worksheet: Co-Design Goals That Act
 description: "A goal-setting worksheet for personal trainers — outcome goals, behavior goals, barrier planning, and built-in review, with a worked fictional example."
 category: "THE PRACTICAL TOOLKIT"
 reading_time: 7
+seo_title: "Client Goal-Setting Worksheet for Personal Trainers"
+short_title: "Goal-setting worksheet"
+related: ["how-to-track-fitness-progress-without-weight", "personal-trainer-client-progress-report-template"]
 ---
 
 Goals are useful when clients can revisit and adjust them as life changes. A goal written on an intake form deserves a conversation throughout the coaching relationship.

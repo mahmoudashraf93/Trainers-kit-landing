@@ -5,7 +5,6 @@ layout: null
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>{{ '/' | absolute_url | xml_escape }}</loc></url>
 <url><loc>{{ '/blog/' | absolute_url | xml_escape }}</loc></url>
-<url><loc>{{ '/changelog.html' | absolute_url | xml_escape }}</loc></url>
 {% for item in site.pages %}<url><loc>{{ item.url | absolute_url | xml_escape }}</loc></url>{% endfor %}
-{% for post in site.posts %}<url><loc>{{ post.url | absolute_url | xml_escape }}</loc></url>{% endfor %}
+{% for post in site.posts %}<url><loc>{{ post.url | absolute_url | xml_escape }}</loc><lastmod>{{ post.updated | default: post.date | date: "%Y-%m-%d" }}</lastmod></url>{% endfor %}
 </urlset>

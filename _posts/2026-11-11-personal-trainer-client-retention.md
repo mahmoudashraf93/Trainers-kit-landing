@@ -4,6 +4,10 @@ title: "Personal Trainer Client Retention: A Respectful Approach to Missed Sessi
 description: "How personal trainers can track retention honestly, follow up with lapsed clients, and approach renewals without pressure or guilt."
 category: "THE PRACTICAL TOOLKIT"
 reading_time: 7
+seo_title: "Personal Trainer Client Retention and Missed Sessions"
+updated: 2026-12-14
+short_title: "Client retention"
+related: ["personal-trainer-weekly-check-in-template", "personal-training-session-package-tracker"]
 ---
 
 Client retention is one of the most discussed topics in personal training, and one of the most poorly handled. The typical approach — chasing clients who go quiet, offering discounts under pressure, or sending form emails with exclamation marks — tends to damage the relationship rather than repair it.
@@ -106,9 +110,10 @@ March          10          0     3         10                 13             100
 April          13          1     2         12                 14              92.3%
 ```
 
-*For this example, “left” means members of the starting cohort who are no longer active at month end; there are no reactivations. Total active at end includes new clients, while cohort retained does not. The next month's starting cohort includes everyone active at the end of the previous month.
+For this example, “left” means members of the starting cohort who are no longer active at month end; there are no reactivations. Total active at end includes new clients, while cohort retained does not. The next month's starting cohort includes everyone active at the end of the previous month.
 
 In a spreadsheet where B is the starting cohort and E is cohort retained, enter `=IF(B2=0,"",E2/B2)` and format the cell as a percentage. If the starting cohort is zero, leave the rate blank. Define "active" and "paused" consistently and document any reactivations separately. Compare trends alongside client feedback.
+
 ---
 
 ## What to Do When Retention Is Low
@@ -121,6 +126,10 @@ Before concluding there's a relationship or marketing problem, review the basics
 - **Practical fit:** Is the schedule, format, or pace still working for their life?
 
 ---
+
+## Can a client keep their program after coaching ends?
+
+Agree on the handoff before the last session. Check what you promised when the client signed up. Ask whether they want a copy of their routine, their progress summary or both. Tell them which files they can keep and when any shared app access will end. Give them a chance to save the materials you agreed to share.
 
 ## Common Pitfalls
 

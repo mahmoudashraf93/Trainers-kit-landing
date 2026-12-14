@@ -4,6 +4,9 @@ title: "Personal Training Client Onboarding Checklist: From First Inquiry to End
 description: "An onboarding checklist for personal trainers — from initial enquiry through the first four weeks, with a printable template and worked example."
 category: "THE PRACTICAL TOOLKIT"
 reading_time: 7
+seo_title: "Personal Training Client Onboarding Checklist"
+short_title: "Client onboarding checklist"
+related: ["personal-trainer-client-intake-form", "personal-training-session-notes-template"]
 ---
 
 A smooth onboarding process sets the tone for the entire client relationship. Done well, it clarifies expectations, makes the first weeks less confusing, and helps you plan appropriate sessions. Done poorly, it creates confusion, scope creep, and early dropout.

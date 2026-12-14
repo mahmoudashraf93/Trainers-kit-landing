@@ -4,6 +4,9 @@ title: "Personal Training Session Notes Template: A Concise Workout Log with Com
 description: "Session notes template for personal trainers — what to record, unit consistency, a completed example, and guidance on secure data storage."
 category: "THE PRACTICAL TOOLKIT"
 reading_time: 6
+seo_title: "Personal Training Session Notes Template and Example"
+short_title: "Session notes template"
+related: ["personal-trainer-weekly-check-in-template", "personal-training-session-package-tracker"]
 ---
 
 Session notes are not a bureaucratic obligation — they are the foundation of intelligent programming. Without them, every conversation about progress is based on memory; with them, you have a reliable record of what was loaded, what was observed, and what comes next.

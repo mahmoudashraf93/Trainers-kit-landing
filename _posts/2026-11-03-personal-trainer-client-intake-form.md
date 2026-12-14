@@ -1,9 +1,17 @@
 ---
 layout: post
-title: "Personal Trainer Client Intake Form: A Copyable Questionnaire Template"
-description: "A copyable personal training intake form template, with guidance on what to collect, what to skip, and how to handle client information responsibly."
+title: "Personal Trainer Client Intake Form and Sample Questions"
+description: "Download a free personal training intake form in Word or fillable PDF. See sample questions about goals, experience and scheduling, plus a completed example."
 category: "THE PRACTICAL TOOLKIT"
 reading_time: 6
+short_title: "Client intake form"
+related: ["personal-training-consultation-questions", "personal-trainer-client-goal-setting-worksheet"]
+updated: 2026-12-14
+downloads:
+  - label: Fillable PDF
+    url: /assets/downloads/trainerskit-client-intake-form.pdf
+  - label: Editable Word
+    url: /assets/downloads/trainerskit-client-intake-form.docx
 ---
 
 The intake form is one of the most consequential pieces of paperwork in a personal training business. It shapes the program you write, the questions you ask in early sessions, and the way you understand a client’s preferences. A good intake form collects what you need and nothing more.
@@ -24,22 +32,24 @@ This article gives you a complete, copyable template with notes on what each sec
 
 ## Copyable Intake Form Template
 
----
+{% include copy.html target="intake-form" label="Copy blank form" %}
 
+<div id="intake-form" markdown="1">
 **PERSONAL TRAINING CLIENT INTAKE FORM**
 *Completed forms are stored confidentially and used only to plan and deliver your training. Please contact your trainer if you would like to access or update your information.*
 
-**Date:** ________________  **Trainer:** ________________
+**Date:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>
+**Trainer:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ---
 
 ### Section 1 — Contact & Basics
 
-- Full name: _______________________________________________
-- Preferred name / pronouns (optional): ______________________
-- Email: __________________________________________________
-- Phone: __________________________________________________
-- Emergency contact name and number: _______________________
+- Full name: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+- Preferred name / pronouns (optional): \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+- Email: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+- Phone: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+- Emergency contact name and number: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ---
 
@@ -47,17 +57,17 @@ This article gives you a complete, copyable template with notes on what each sec
 
 1. What is the main outcome you are hoping to achieve from personal training?
 
-   ________________________________________________________
+   \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 2. Is there a specific date or event you are working towards? If so, when?
 
-   ________________________________________________________
+   \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-3. On a scale of 1–10, how important is this goal to you right now? ____
+3. On a scale of 1–10, how important is this goal to you right now? \_\_\_\_
 
 4. What has stopped you from reaching this goal in the past, if anything?
 
-   ________________________________________________________
+   \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ---
 
@@ -70,31 +80,33 @@ This article gives you a complete, copyable template with notes on what each sec
 6. What types of exercise have you done before? (tick all that apply)
 
    ☐ Gym weights  ☐ Group fitness classes  ☐ Running / cycling / swimming
-   ☐ Team sports  ☐ Yoga / Pilates  ☐ Other: _________________
+   ☐ Team sports  ☐ Yoga / Pilates  ☐ Other: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-7. Do you have any current injuries, persistent pain, or physical restrictions I should know about before we train?
+7. Are there movements or activities you need to adapt or avoid?
 
-   ________________________________________________________
+   \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
    *(Use the pre-exercise screening process required by your facility and professional guidance for every new client, regardless of the answer here.)*
 
 8. Have you worked with a personal trainer before? If so, what worked well and what didn't?
 
-   ________________________________________________________
+   \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+{:start="5"}
 
 ---
 
 ### Section 4 — Schedule & Availability
 
-9. How many sessions per week are you aiming for? ______
+9. How many sessions per week are you aiming for? \_\_\_\_\_\_
 
 10. Which days and times generally work best for you?
 
-    ________________________________________________________
+    \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 11. Do you have any upcoming periods of unavailability (holidays, work travel, etc.)?
 
-    ________________________________________________________
+    \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+{:start="9"}
 
 ---
 
@@ -102,7 +114,7 @@ This article gives you a complete, copyable template with notes on what each sec
 
 12. Are there any types of exercise you strongly dislike or wish to avoid?
 
-    ________________________________________________________
+    \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 13. Do you prefer working out with music? ☐ Yes  ☐ No  ☐ No preference
 
@@ -112,12 +124,13 @@ This article gives you a complete, copyable template with notes on what each sec
 
 15. Are there any accessibility or communication adjustments that would make sessions more comfortable for you?
 
-    ________________________________________________________
+    \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
     *(Optional and confidential — share only what you are comfortable sharing.)*
 
 16. Do you have access to equipment outside of our sessions? If so, what?
 
-    ________________________________________________________
+    \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+{:start="12"}
 
 ---
 
@@ -125,13 +138,14 @@ This article gives you a complete, copyable template with notes on what each sec
 
 17. How do you prefer to be contacted between sessions?
 
-    ☐ Email  ☐ SMS / WhatsApp  ☐ App: _____________  ☐ Phone call
+    ☐ Email  ☐ SMS / WhatsApp  ☐ App: \_\_\_\_\_\_\_\_\_\_\_\_\_  ☐ Phone call
 
 18. How quickly do you typically respond to messages?
 
-    ________________________________________________________
+    \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 19. Are you comfortable with me sending a brief weekly check-in message?  ☐ Yes  ☐ No
+{:start="17"}
 
 ---
 
@@ -139,7 +153,8 @@ This article gives you a complete, copyable template with notes on what each sec
 
 *I confirm that the information above is accurate to the best of my knowledge. I understand that personal training does not replace medical advice and that I will inform my trainer of any changes to my health or physical condition.*
 
-Signature: ________________________________  Date: __________
+Signature: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  Date: \_\_\_\_\_\_\_\_\_\_
+</div>
 
 ---
 
