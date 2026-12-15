@@ -6,7 +6,7 @@ category: "THE PRACTICAL TOOLKIT"
 reading_time: 6
 short_title: "Client intake form"
 related: ["personal-training-consultation-questions", "personal-trainer-client-goal-setting-worksheet"]
-updated: 2026-12-14
+updated: 2026-12-15
 downloads:
   - label: Fillable PDF
     url: /assets/downloads/trainerskit-client-intake-form.pdf
@@ -170,9 +170,11 @@ Signature: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  Dat
 
 ---
 
-## Worked Example
+## Worked Example {#ken-intake}
 
-**Client:** Marcus wants to build strength, has exercised occasionally, and prefers direct feedback and morning sessions. The trainer uses those answers to propose two manageable morning appointments and asks which kind of feedback he finds helpful. The trainer separately follows the applicable pre-exercise screening process before exercise.
+Ken, a fictional client, wants to build strength, has exercised occasionally, and prefers direct feedback and morning sessions. The trainer uses those answers to propose two manageable morning appointments and asks which kind of feedback he finds helpful. The trainer separately follows the applicable pre-exercise screening process before exercise.
+
+Ken agrees to record his lifts and check his weight once a month. On 3 November his trainer writes 77.3 kg in the [session notes](/blog/personal-training-session-notes-template/#from-notes). On 1 December they compare [both entries on the weight chart](/blog/free-personal-trainer-client-progress-tracker/#two-check-ins) and prepare a [monthly progress report](/blog/personal-trainer-client-progress-report-template/#two-dates). The trainer enters the agreed measurements by hand. The intake form stays separate.
 
 ---
 
