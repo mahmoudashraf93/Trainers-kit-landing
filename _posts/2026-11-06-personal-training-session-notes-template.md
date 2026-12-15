@@ -1,5 +1,6 @@
 ---
 layout: post
+updated: 2026-12-15
 title: "Personal Training Session Notes Template: A Concise Workout Log with Completed Example"
 description: "Session notes template for personal trainers — what to record, unit consistency, a completed example, and guidance on secure data storage."
 category: "THE PRACTICAL TOOLKIT"
@@ -125,6 +126,10 @@ If shoulder discomfort reported at any point, refer to physiotherapist.
 **Subjective data matters.** An objective increase in load means less if the client reported zero energy and was helped by adrenaline. Context makes the number meaningful.
 
 ---
+
+## From a note to a monthly review {#from-notes}
+
+For example, Ken’s coach records “3 November, 77.3 kg” and “1 December, 77.8 kg” in separate sessions. These are fictional entries. Include the measurement conditions so you can tell whether the readings are comparable. See [where the two values appear on the iPhone chart](/blog/free-personal-trainer-client-progress-tracker/#two-check-ins), then [copy them into a progress report](/blog/personal-trainer-client-progress-report-template/#two-dates).
 
 ## Secure Data Storage
 
