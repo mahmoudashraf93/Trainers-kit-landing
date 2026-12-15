@@ -6,7 +6,7 @@ category: "THE PRACTICAL TOOLKIT"
 reading_time: 7
 short_title: "Monthly progress report"
 related: ["free-personal-trainer-client-progress-tracker", "personal-trainer-weekly-check-in-template"]
-updated: 2026-12-14
+updated: 2026-12-15
 downloads:
   - label: Fillable PDF
     url: /assets/downloads/trainerskit-monthly-progress-report.pdf
@@ -184,6 +184,10 @@ Behavior goal: Continue morning mobility routine; add one 15-min solo practice s
 Agreed changes: Replace one isolation exercise with RDL technique work at low load; continue row progression.
 
 ---
+
+## Bring two dates into the report {#two-dates}
+
+In the [fictional Ken example](/blog/free-personal-trainer-client-progress-tracker/#two-check-ins), the coach copies 77.3 kg on 3 November and 77.8 kg on 1 December into one row. Enter +0.5 kg in the change column. Check the dates against the [session notes](/blog/personal-training-session-notes-template/#from-notes) before sharing. Pair the change with Ken’s lifting results and ask which measure he wants to follow next month.
 
 ## How to Deliver the Report
 

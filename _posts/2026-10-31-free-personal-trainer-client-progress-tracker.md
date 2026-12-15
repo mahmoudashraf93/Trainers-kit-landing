@@ -1,5 +1,6 @@
 ---
 layout: post
+updated: 2026-12-15
 title: Free personal trainer client progress tracker
 description: Track the measurements and training results that matter to each client with a free, editable Excel workbook.
 category: THE PRACTICAL TOOLKIT
@@ -17,6 +18,8 @@ toc:
     id: what-to-track
   - title: How to use the workbook
     id: how-to-use
+  - title: Compare two check-ins on iPhone
+    id: two-check-ins
   - title: Make progress meaningful
     id: meaningful-progress
 seo_title: "Free Personal Trainer Client Progress Tracker"
@@ -39,6 +42,19 @@ The workbook gives you space for a date, body weight, waist measurement, body fa
 The weight and waist charts use the 30 prepared rows and update when you enter measurements. Leave a measure blank when it is not relevant. If you add rows beyond row 37, extend the chart ranges as well.
 
 The **Tracker** tab starts blank. The **Example** tab contains fictional data, so you can see the intended format without overwriting the blank tracker.
+
+## Compare two check-ins on iPhone {#two-check-ins}
+
+Suppose Ken, a fictional client, agrees to track weight alongside his strength goal. His coach enters **77.3 kg on 3 November** and **77.8 kg on 1 December** in two workbook rows. The difference is +0.5 kg. That number alone cannot tell Ken how much muscle he gained.
+
+For a phone record, enter the measurements separately in TrainersKit. The workbook does not sync with the app. Open Ken’s client details and find **Metrics Charts**. On the Weight chart, the final point is 77.8 and the previous point is 77.3. Choose **View more** for the wider history.
+
+<figure class="metric-demo">
+  <img src="/assets/site/measurement-history.png" width="1206" height="2622" alt="Demo client Ken Adams in TrainersKit with the last two Weight chart values at 77.3 and 77.8 kilograms" loading="lazy">
+  <figcaption>TrainersKit demo profile. The dates in this example are fictional.</figcaption>
+</figure>
+
+Record the context in your [session notes](/blog/personal-training-session-notes-template/#from-notes). At the next review, move the two readings into the [monthly report](/blog/personal-trainer-client-progress-report-template/#two-dates) and agree on a next step.
 
 ## Make progress meaningful {#meaningful-progress}
 
